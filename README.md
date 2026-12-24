@@ -27,3 +27,13 @@ Saya terbuka untuk **magang dan kolaborasi pengembangan web** di Yogyakarta atau
 - **Frontend** — HTML, CSS, JavaScript, Blade, Alpine.js, Tailwind CSS, Bootstrap, React
 - **Backend dan basis data** — PHP, Laravel, Sanctum, Node.js, MySQL, PostgreSQL
 - **Desain dan pengembangan** — Figma, prototipe interaktif, Git, GitHub, Vercel
+
+## Sertifikat
+
+### Semifinalis STACK GDGoC ITB Hackathon 2026
+
+Bersama Tim AADC, saya lolos ke babak semifinal hackathon yang diselenggarakan oleh GDGoC ITB pada 2026.
+
+<a href="https://portobagas.vercel.app/assets/stack-2026.pdf"><img src="https://raw.githubusercontent.com/bagasmaulana886/porto_bagas/main/assets/stack-2026.webp" width="420" alt="Sertifikat semifinalis STACK 2026 untuk Bagas Maulana Novia Afdani"></a>
+
+23 Desember 2026 · [Lihat sertifikat (PDF)](https://portobagas.vercel.app/assets/stack-2026.pdf) · [Lihat di portofolio](https://portobagas.vercel.app/#sertifikat)
