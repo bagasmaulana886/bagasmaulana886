@@ -6,7 +6,7 @@ Saya membangun aplikasi web dengan Laravel dan JavaScript serta merancang antarm
 
 Saya terbuka untuk **magang dan kolaborasi pengembangan web** di Yogyakarta atau secara jarak jauh.
 
-[Portofolio](https://porto-bagas-delta.vercel.app/) · [Email kampus](mailto:bagas.maulana@students.amikom.ac.id) · [Kontak lainnya](https://porto-bagas-delta.vercel.app/#kontak)
+[Portofolio](https://porto-bagas-delta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bagas-maulana-155599452/) · [Email kampus](mailto:bagas.maulana@students.amikom.ac.id) · [Kontak lainnya](https://porto-bagas-delta.vercel.app/#kontak)
 
 ## Proyek Pilihan
 
